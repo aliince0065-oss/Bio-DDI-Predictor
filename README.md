@@ -5,7 +5,7 @@
 [![Status](https://img.shields.io/badge/Status-In_Development-yellow.svg)](https://github.com/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![MATLAB](https://img.shields.io/badge/MATLAB-R2026a%2B-orange.svg)](https://www.mathworks.com/)
-[![Python](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.14%2B-blue.svg)](https://www.python.org/)
 
 ---
 
@@ -101,7 +101,7 @@ Drug-drug interaction (DDI) prediction is a persistent bottleneck in pharmaceuti
 | Domain | Tool / Library |
 | :--- | :--- |
 | Primary platform | MATLAB (App Designer, `.mlapp`) |
-| Cheminformatics engine | Python 3.11+, RDKit (via MATLAB `pyenv` IPC) |
+| Cheminformatics engine | Python 3.14+, RDKit (via MATLAB `pyenv` IPC) |
 | Data sources | PubChem REST API, Stanford BioSNAP Decagon, SIDER |
 | Literature retrieval | NCBI PubMed E-utilities REST API |
 | Semantic interpretation (RAG) | Claude 3.5 Sonnet API, or Llama 3 via local Ollama |
@@ -113,7 +113,7 @@ Drug-drug interaction (DDI) prediction is a persistent bottleneck in pharmaceuti
 > Setup instructions will be finalized once the core pipeline stabilizes. Current expected requirements:
 
 - MATLAB R20206a or later (with Python interface / `pyenv` support)
-- Python 3.11+ with RDKit installed in the environment `pyenv` points to
+- Python 3.14+ with RDKit installed in the environment `pyenv` points to
 - API credentials (if using cloud LLM inference) set as environment variables — **never committed to source control**:
 
   ```bash
