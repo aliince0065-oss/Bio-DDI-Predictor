@@ -153,3 +153,11 @@ Distributed under the **GNU General Public License v3 (GPLv3)**. See [`LICENSE`]
 
 ## 📚 References
 
+1. **Decagon Dataset (BioSNAP):** Zitnik, M., Agrawal, M., & Leskovec, J. (2018). Modeling polypharmacy side effects with graph neural networks. *Bioinformatics*, 34(13), i457-i466.
+2. **SIDER Database:** Kuhn, M., Letunic, I., Jensen, L. J., & Bork, P. (2016). The SIDER database of side effects and drug indications. *Nucleic Acids Research*, 44(D1), D1075-D1079.
+3. **RDKit Cheminformatics:** Landrum, G. (2016). RDKit: Open-source cheminformatics. *Online: http://www.rdkit.org*.
+4. **PubChem REST API:** Kim, S., et al. (2023). PubChem 2023 update. *Nucleic Acids Research*, 51(D1), D1373-D1380.
+5. **NCBI PubMed E-utilities:** Sayers, E. (2010). Entrez Programming Utilities Help. *National Center for Biotechnology Information (US)*.
+6. **Youden's J Statistic:** Youden, W. J. (1950). Index for rating diagnostic tests. *Cancer*, 3(1), 32-35.
+7. **Tomek Links Sampling:** Tomek, I. (1976). An experiment with the edited nearest-neighbor rule. *IEEE Transactions on Systems, Man, and Cybernetics*, (6), 448-452.
+8. **Retrieval-Augmented Generation (RAG):** Lewis, P., et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. *Advances in Neural Information Processing Systems*, 33, 9459-9474.
